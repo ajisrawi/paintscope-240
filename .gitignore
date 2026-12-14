@@ -1,0 +1,20 @@
+# build products
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+__pycache__/
+*.pyc
+node_modules/
+
+# logs and backups
+*.log
+*.bak
+*.blend1
+
+# intermediate PCB runs (kept locally for comparison)
+hardware/out/PaintScope-Main.*/
+# runtime copy of the OpenPCB tool modules made by islands.mjs (not part of this project)
+hardware/gen/.toolcache/
+
+# large generated sample projects (regenerate with: python -m paintscope.cli demo)
+*.psproj

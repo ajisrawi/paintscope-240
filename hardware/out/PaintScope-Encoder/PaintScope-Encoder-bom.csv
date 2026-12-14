@@ -1,0 +1,5 @@
+Item,Quantity,Reference,Value,Part,PCB Footprint,Manufacturer,MPN,Description
+1,1,C1,100nF,C,C_0402_1005Metric,,,
+2,1,C2,1µF,C,C_0402_1005Metric,,,
+3,1,J1,MAIN,CONN_1x4,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,JST SM04B-SRSS-TB,
+4,1,U1,AS5048B-HTSP,AS5048B,TSSOP-14_4.4x5mm_P0.65mm,,ams AS5048B-HTSP,"Magnetic position sensor, 14-bit, PWM output, I2C Interface, TSSOP-14"

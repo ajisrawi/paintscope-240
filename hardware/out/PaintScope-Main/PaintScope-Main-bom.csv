@@ -1,0 +1,79 @@
+Item,Quantity,Reference,Value,Part,PCB Footprint,Manufacturer,MPN,Description
+1,1,BT1,18650 Li-ion 3500mAh,Battery_Cell,BatteryHolder_Keystone_1042_1x18650,,Keystone 1042 + Samsung INR18650-35E,Single-cell battery
+2,1,BZ1,CMT-8504,Buzzer,MagneticBuzzer_CUI_CMT-8504-100-SMT,,CUI CMT-8504-100-SMT,"Buzzer, polarized"
+3,14,C1 C2 C6 C11 C12 C14 C15 C17 C24 C34 C62 C63 C68 C70,10µF,C,C_0603_1608Metric,,,
+4,3,C3 C10 C13,4.7µF,C,C_0603_1608Metric,,,
+5,25,C4 C5 C18 C20 C21 C22 C23 C35 C36 C37 C38 C39 C40 C46 C47 C48 C60 C61 C64 C67 C69 C71 C73 C75 C76,100nF,C,C_0402_1005Metric,,,
+6,2,C7 C8,22µF,C,C_0805_2012Metric,,,
+7,9,C16 C42 C50 C51 C55 C56 C65 C66 C72,1µF,C,C_0402_1005Metric,,,
+8,4,C26 C27 C28 C29,100pF C0G,C,C_0402_1005Metric,,,
+9,3,C30 C31 C43,1nF C0G,C,C_0402_1005Metric,,,
+10,1,C32,10nF,C,C_0402_1005Metric,,,
+11,1,C33,1nF,C,C_0402_1005Metric,,,
+12,1,C41,100pF,C,C_0402_1005Metric,,,
+13,1,C44,22nF C0G,C,C_0402_1005Metric,,,
+14,1,C45,470pF C0G,C,C_0402_1005Metric,,,
+15,4,C52 C53 C57 C58,330pF C0G,C,C_0402_1005Metric,,,
+16,2,C54 C59,2.2nF C0G,C,C_0402_1005Metric,,,
+17,1,D1,RED,LED,LED_0603_1608Metric,,,Light emitting diode
+18,1,D2,1N4148W,D,D_SOD-123,,,Diode
+19,1,D3,GREEN,LED,LED_0603_1608Metric,,,Light emitting diode
+20,1,D4,BLUE,LED,LED_0603_1608Metric,,,Light emitting diode
+21,1,FB1,BLM18PG221SN1,FB,L_0603_1608Metric,,Murata BLM18PG221SN1D,
+22,1,J1,USB-C,USB_C_Receptacle_USB2.0_14P,USB_C_Receptacle_HRO_TYPE-C-31-M-12,,HRO TYPE-C-31-M-12,USB 2.0-only 14P Type-C Receptacle connector
+23,1,J3,OLED SSD1306 128x64,CONN_1x4,PinHeader_1x04_P2.54mm_Vertical,,"0.96"" I2C OLED module",
+24,1,J4,ENCODER,CONN_1x4,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,JST SM04B-SRSS-TB,
+25,1,J5,UART/DEBUG,CONN_1x4,PinHeader_1x04_P2.54mm_Vertical,,,
+26,1,L1,2.2µH,L,L_Coilcraft_XAL4020-XXX,,Coilcraft XAL4020-222MEC,
+27,1,Q1,FS8205A,FS8205A,TSSOP-8_4.4x3mm_P0.65mm,,"Fortune FS8205A (dual N-MOSFET, common drain)","Dual N-channel MOSFET, common drain, Li-ion protection"
+28,1,Q2,MMBT3904,MMBT3904,SOT-23,,,"0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+29,2,R1 R2,5.1k,R,R_0402_1005Metric,,,
+30,15,R3 R9 R10 R21 R37 R38 R40 R42 R44 R45 R48 R70 R71 R72 R76,10k,R,R_0402_1005Metric,,,
+31,1,R4,1.15k 1%,R,R_0402_1005Metric,,,
+32,1,R5,48.7k,R,R_0402_1005Metric,,,
+33,1,R6,3.0k,R,R_0402_1005Metric,,,
+34,1,R7,1.0k 1%,R,R_0402_1005Metric,,,
+35,2,R8 R78,2.2k,R,R_0402_1005Metric,,,
+36,6,R11 R14 R34 R35 R36 R47,100,R,R_0402_1005Metric,,,
+37,7,R12 R50 R51 R56 R57 R75 R77,1k,R,R_0402_1005Metric,,,
+38,1,R15,680k 1%,R,R_0402_1005Metric,,,
+39,1,R16,100k 1%,R,R_0402_1005Metric,,,
+40,2,R17 R22,33.2k 1%,R,R_0402_1005Metric,,,
+41,2,R18 R23,30.1k,R,R_0402_1005Metric,,,
+42,2,R19 R24,3.32k,R,R_0402_1005Metric,,,
+43,1,R20,100k,R,R_0402_1005Metric,,,
+44,2,R25 R26,470k 1%,R,R_0402_1005Metric,,,
+45,2,R30 R31,49.9,R,R_0402_1005Metric,,,
+46,1,R32,0,R,R_0402_1005Metric,,,
+47,1,R33,DNP 10k,R,R_0402_1005Metric,,,
+48,1,R39,5.1k 1%,R,R_0402_1005Metric,,,
+49,5,R41 R54 R55 R60 R61,33,R,R_0402_1005Metric,,,
+50,1,R43,6.8k,R,R_0402_1005Metric,,,
+51,1,R46,1.0k,R,R_0402_1005Metric,,,
+52,4,R52 R53 R58 R59,2k,R,R_0402_1005Metric,,,
+53,1,R62,16.5k 0.1%,R,R_0402_1005Metric,,,
+54,1,R63,10k 0.1%,R,R_0402_1005Metric,,,
+55,2,R73 R74,4.7k,R,R_0402_1005Metric,,,
+56,1,SW1,POWER,SW_SPDT,SW_SPDT_PCM12,,C&K PCM12SMTR,"Switch, single pole double throw"
+57,1,SW2,SCAN,SW_Push,SW_SPST_TL3342,,E-Switch TL3342F160QG,"Push button switch, generic, two pins"
+58,1,SW3,MODE/BOOT,SW_Push,SW_SPST_TL3342,,E-Switch TL3342F160QG,"Push button switch, generic, two pins"
+59,1,SW4,RESET,SW_Push,SW_SPST_TL3342,,E-Switch TL3342F160QG,"Push button switch, generic, two pins"
+60,1,TP1,VTUNE,TestPoint,TestPoint_Pad_D1.0mm,,,test point
+61,1,TP2,MUXOUT,TestPoint,TestPoint_Pad_D1.0mm,,,test point
+62,1,TP3,3V3_RF,TestPoint,TestPoint_Pad_D1.0mm,,,test point
+63,1,TP4,IF_I,TestPoint,TestPoint_Pad_D1.0mm,,,test point
+64,1,U1,USBLC6-2SC6,USBLC6-2SC6,SOT-23-6,,ST USBLC6-2SC6,"Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+65,1,U2,BQ24074RGTR,BQ24074RGT,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,,TI BQ24074RGTR,"USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16"
+66,1,U3,DW01A,DW01A,SOT-23-6,,Fortune DW01A,"Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery"
+67,1,U4,TPS63000DRC,TPS63000,Texas_DRC0010J_ThermalVias,,TI TPS63000DRCR,"Buck-Boost Converter, 1.8-5.5V Input Voltage, 1.8A Switch Current, Adjustable 1.2-5.5V Output Voltage, VSON-10"
+68,2,U5 U6,LT3045EDD,LT3045xDD,DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm,,ADI LT3045EDD#PBF,"500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR Linear Regulator, DFN-10"
+69,1,U7,AP2112K-3.3,AP2112K-3.3,SOT-23-5,,Diodes AP2112K-3.3TRG1,"600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+70,1,U8,TRA_240_097,TRA_240_097,QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm_ThermalVias,,indie Semiconductor TRA_240_097 (+ lens),"240 GHz FMCW radar transceiver, 45 GHz BW, antenna on chip (indie Semiconductor)"
+71,1,U9,ADF4158CCPZ,ADF4158,LFCSP-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm,,ADI ADF4158CCPZ,"0.5-6.1GHz fractional-N PLL, LFCSP-24"
+72,1,U10,ADA4807-1,ADA4807-1,SOT-23-6,,ADI ADA4807-1ARJZ,"Single Rail-to-Rail Input/Output Amplifiers, with disable, SC-70-6/SOT-23-6"
+73,1,U11,SN74LVC8T245PW,SN74LVC8T245,TSSOP-24_4.4x7.8mm_P0.65mm,,TI SN74LVC8T245PWR,8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs
+74,1,U12,ADA4940-2,ADA4940-2,LFCSP-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm,,ADI ADA4940-2ACPZ,"Ultralow Power, Low Distortion, Fully Differential ADC Drivers, Dual-Channel, LFCSP-24"
+75,1,U13,AD7380-4,AD7380-4,LFCSP-24-1EP_4x4mm_P0.5mm_EP0.5x0.5mm,,ADI AD7380-4BCPZ,"Differential Input, Quad, External Reference Simultaneous Sampling, 16-bit resolution, SAR ADC, SNR = 92 dB at VREF=3.3V, UQFN-24 (LFCSP-24)"
+76,1,U14,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1,,Espressif ESP32-S3-WROOM-1-N16R8,"RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+77,1,U15,LSM6DSL,LSM6DSL,LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,,ST LSM6DSLTR,"I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC"
+78,1,Y1,50 MHz,ASE-xxxMHz,Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,,Abracon ASE-50.000MHZ-LC-T,"3.3V CMOS SMD Crystal Clock Oscillator, Abracon"

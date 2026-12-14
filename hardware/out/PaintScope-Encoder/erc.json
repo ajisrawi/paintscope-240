@@ -1,0 +1,81 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 3,
+ "summary": "off-grid 3",
+ "items": [
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/ENCODER",
+   "at": {
+    "id": 24,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C1",
+    "x": 4100,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C2 is off the 100 mil grid",
+   "page": "SCHEMATIC1/ENCODER",
+   "at": {
+    "id": 29,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C2",
+    "x": 5700,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "J1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/ENCODER",
+   "at": {
+    "id": 34,
+    "lib": "OpenSch",
+    "part": "CONN_1x4",
+    "unit": 0,
+    "ref": "J1",
+    "x": 7550,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "MAIN",
+     "PCB Footprint": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+     "MPN": "JST SM04B-SRSS-TB"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  }
+ ]
+}

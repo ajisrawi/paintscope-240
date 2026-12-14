@@ -1,0 +1,14 @@
+{
+ "board": "PaintScope-Main",
+ "erc": {
+  "errors": 0,
+  "warnings": 141,
+  "summary": "no-driver 1, off-grid 140"
+ },
+ "drc": {
+  "ok": true,
+  "violations": 0,
+  "summary": "none"
+ },
+ "unrouted": 2
+}

@@ -1,0 +1,14 @@
+{
+ "board": "PaintScope-Encoder",
+ "erc": {
+  "errors": 0,
+  "warnings": 3,
+  "summary": "off-grid 3"
+ },
+ "drc": {
+  "ok": true,
+  "violations": 3,
+  "summary": "annular-ring 2, silk-off-board 1"
+ },
+ "unrouted": 0
+}

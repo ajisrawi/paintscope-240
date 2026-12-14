@@ -1,0 +1,3422 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 141,
+ "summary": "no-driver 1, off-grid 140",
+ "items": [
+  {
+   "kind": "no-driver",
+   "severity": "warning",
+   "message": "net N00004 has inputs but no driving source",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "x": 2650,
+    "y": 1750
+   },
+   "net": "N00004"
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "J1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 1,
+    "lib": "Connector",
+    "part": "USB_C_Receptacle_USB2.0_14P",
+    "unit": 0,
+    "ref": "J1",
+    "x": 1450,
+    "y": 2250,
+    "rot": 0,
+    "props": {
+     "Value": "USB-C",
+     "PCB Footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+     "MPN": "HRO TYPE-C-31-M-12"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 20,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R1",
+    "x": 3650,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "5.1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R2 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 25,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R2",
+    "x": 5250,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "5.1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 43,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C1",
+    "x": 8850,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R3 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 77,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R3",
+    "x": 13450,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "emulates 25 °C NTC (TS function unused)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 82,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R4",
+    "x": 15350,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "1.15k 1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "IIN max = 1610/R = 1.4 A"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R5 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 87,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R5",
+    "x": 17150,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "48.7k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "safety timer"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R6 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 92,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R6",
+    "x": 19150,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "3.0k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "ITERM = 0.03*R/RISET = 90 mA"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R7 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 97,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R7",
+    "x": 21050,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "1.0k 1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "ICHG = 890/R = 0.89 A"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C3 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 107,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C3",
+    "x": 3350,
+    "y": 4300,
+    "rot": 0,
+    "props": {
+     "Value": "4.7µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "D1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 112,
+    "lib": "Device",
+    "part": "LED",
+    "unit": 0,
+    "ref": "D1",
+    "x": 5050,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "RED",
+     "PCB Footprint": "LED_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R8 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 117,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R8",
+    "x": 7000,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "2.2k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R9 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 122,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R9",
+    "x": 9200,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R10 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 127,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R10",
+    "x": 11400,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "BT1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 132,
+    "lib": "Device",
+    "part": "Battery_Cell",
+    "unit": 0,
+    "ref": "BT1",
+    "x": 12750,
+    "y": 4750,
+    "rot": 0,
+    "props": {
+     "Value": "18650 Li-ion 3500mAh",
+     "PCB Footprint": "BatteryHolder_Keystone_1042_1x18650",
+     "MPN": "Keystone 1042 + Samsung INR18650-35E"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R11 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 149,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R11",
+    "x": 16200,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "100",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 154,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C4",
+    "x": 18150,
+    "y": 4300,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R12 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 159,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R12",
+    "x": 20000,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "Q1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 164,
+    "lib": "CarRadar",
+    "part": "FS8205A",
+    "unit": 0,
+    "ref": "Q1",
+    "x": 1950,
+    "y": 6100,
+    "rot": 0,
+    "props": {
+     "Value": "FS8205A",
+     "PCB Footprint": "TSSOP-8_4.4x3mm_P0.65mm",
+     "MPN": "Fortune FS8205A (dual N-MOSFET, common drain)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "SW1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 181,
+    "lib": "Switch",
+    "part": "SW_SPDT",
+    "unit": 0,
+    "ref": "SW1",
+    "x": 4050,
+    "y": 6050,
+    "rot": 0,
+    "props": {
+     "Value": "POWER",
+     "PCB Footprint": "SW_SPDT_PCM12",
+     "MPN": "C&K PCM12SMTR"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 188,
+    "lib": "Regulator_Switching",
+    "part": "TPS63000",
+    "unit": 0,
+    "ref": "U4",
+    "x": 6150,
+    "y": 6400,
+    "rot": 0,
+    "props": {
+     "Value": "TPS63000DRC",
+     "PCB Footprint": "Texas_DRC0010J_ThermalVias",
+     "MPN": "TI TPS63000DRCR"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R14 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 209,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R14",
+    "x": 8150,
+    "y": 5950,
+    "rot": 0,
+    "props": {
+     "Value": "100",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C5 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 214,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C5",
+    "x": 10250,
+    "y": 6000,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "L1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 219,
+    "lib": "OpenSch",
+    "part": "L",
+    "unit": 0,
+    "ref": "L1",
+    "x": 11950,
+    "y": 5900,
+    "rot": 0,
+    "props": {
+     "Value": "2.2µH",
+     "PCB Footprint": "L_Coilcraft_XAL4020-XXX",
+     "MPN": "Coilcraft XAL4020-222MEC"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R15 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 224,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R15",
+    "x": 13750,
+    "y": 5950,
+    "rot": 0,
+    "props": {
+     "Value": "680k 1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "VOUT = 0.5*(1+680/100) = 3.9 V"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R16 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 229,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R16",
+    "x": 15550,
+    "y": 5950,
+    "rot": 0,
+    "props": {
+     "Value": "100k 1%",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C6 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 234,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C6",
+    "x": 17250,
+    "y": 6000,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C8 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 244,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C8",
+    "x": 20550,
+    "y": 6000,
+    "rot": 0,
+    "props": {
+     "Value": "22µF",
+     "PCB Footprint": "C_0805_2012Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U5 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 249,
+    "lib": "Regulator_Linear",
+    "part": "LT3045xDD",
+    "unit": 0,
+    "ref": "U5",
+    "x": 2050,
+    "y": 8250,
+    "rot": 0,
+    "props": {
+     "Value": "LT3045EDD",
+     "PCB Footprint": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+     "MPN": "ADI LT3045EDD#PBF"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R17 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 268,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R17",
+    "x": 4250,
+    "y": 8100,
+    "rot": 0,
+    "props": {
+     "Value": "33.2k 1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "VOUT = 100 µA * R = 3.32 V"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C10 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 273,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C10",
+    "x": 6050,
+    "y": 8150,
+    "rot": 0,
+    "props": {
+     "Value": "4.7µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C11 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 288,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C11",
+    "x": 11550,
+    "y": 8150,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C12 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 293,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C12",
+    "x": 13350,
+    "y": 8150,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R20 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 298,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R20",
+    "x": 15050,
+    "y": 8100,
+    "rot": 0,
+    "props": {
+     "Value": "100k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "radar rail off until firmware enables it"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R21 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 303,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R21",
+    "x": 16750,
+    "y": 8100,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U6 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 308,
+    "lib": "Regulator_Linear",
+    "part": "LT3045xDD",
+    "unit": 0,
+    "ref": "U6",
+    "x": 19050,
+    "y": 8250,
+    "rot": 0,
+    "props": {
+     "Value": "LT3045EDD",
+     "PCB Footprint": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+     "MPN": "ADI LT3045EDD#PBF"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R23 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 336,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R23",
+    "x": 3750,
+    "y": 9750,
+    "rot": 0,
+    "props": {
+     "Value": "30.1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R24 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 341,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R24",
+    "x": 5950,
+    "y": 9750,
+    "rot": 0,
+    "props": {
+     "Value": "3.32k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C15 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 351,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C15",
+    "x": 9450,
+    "y": 9800,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C17 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 371,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C17",
+    "x": 15050,
+    "y": 9800,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R25 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 376,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R25",
+    "x": 16700,
+    "y": 9750,
+    "rot": 0,
+    "props": {
+     "Value": "470k 1%",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R26 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 381,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R26",
+    "x": 19150,
+    "y": 9750,
+    "rot": 0,
+    "props": {
+     "Value": "470k 1%",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C18 is off the 100 mil grid",
+   "page": "SCHEMATIC1/POWER",
+   "at": {
+    "id": 386,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C18",
+    "x": 21150,
+    "y": 9800,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U8 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 391,
+    "lib": "CarRadar",
+    "part": "TRA_240_097",
+    "unit": 0,
+    "ref": "U8",
+    "x": 2250,
+    "y": 2250,
+    "rot": 0,
+    "props": {
+     "Value": "TRA_240_097",
+     "PCB Footprint": "QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm_ThermalVias",
+     "MPN": "indie Semiconductor TRA_240_097 (+ lens)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C20 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 441,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C20",
+    "x": 4600,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C21 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 446,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C21",
+    "x": 6400,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C22 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 451,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C22",
+    "x": 8150,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C23 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 456,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C23",
+    "x": 9950,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C24 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 461,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C24",
+    "x": 11750,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C26 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 466,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C26",
+    "x": 13700,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100pF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R30 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 471,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R30",
+    "x": 16250,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "49.9",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "LOout 50 Ω termination (unused)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C27 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 476,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C27",
+    "x": 18100,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100pF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R32 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 486,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R32",
+    "x": 2000,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "0",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "TXpwr = 0 V -> max TX power"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R33 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 491,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R33",
+    "x": 3950,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "DNP 10k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "fit + remove R32 to reduce TX power"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C28 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 496,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C28",
+    "x": 6050,
+    "y": 4200,
+    "rot": 0,
+    "props": {
+     "Value": "100pF C0G",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "DC block, divider output 3.09-3.72 GHz"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R34 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 506,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R34",
+    "x": 10650,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "100",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "100 Ω differential termination at PLL"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R35 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 511,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R35",
+    "x": 12700,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "100",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R36 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 521,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R36",
+    "x": 16500,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "100",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C31 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 526,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C31",
+    "x": 18450,
+    "y": 4200,
+    "rot": 0,
+    "props": {
+     "Value": "1nF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R37 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 531,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R37",
+    "x": 20350,
+    "y": 4150,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C32 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 536,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C32",
+    "x": 1950,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "10nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R38 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 541,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R38",
+    "x": 3750,
+    "y": 5000,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C33 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 546,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C33",
+    "x": 5700,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "1nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C34 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 597,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C34",
+    "x": 13000,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C35 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 602,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C35",
+    "x": 14850,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C36 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 607,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C36",
+    "x": 16650,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C37 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 612,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C37",
+    "x": 18500,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C38 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 617,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C38",
+    "x": 20350,
+    "y": 5050,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R39 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 622,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R39",
+    "x": 1950,
+    "y": 7800,
+    "rot": 0,
+    "props": {
+     "Value": "5.1k 1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "charge-pump current reference"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R40 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 627,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R40",
+    "x": 3750,
+    "y": 7800,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C39 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 641,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C39",
+    "x": 8100,
+    "y": 7850,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R41 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 646,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R41",
+    "x": 9950,
+    "y": 7800,
+    "rot": 0,
+    "props": {
+     "Value": "33",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C40 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 651,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C40",
+    "x": 11750,
+    "y": 7850,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R42 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 656,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R42",
+    "x": 13850,
+    "y": 7800,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "MUXOUT ramp status -> ADC channel C (chirp sync)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R43 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 661,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R43",
+    "x": 16050,
+    "y": 7800,
+    "rot": 0,
+    "props": {
+     "Value": "6.8k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C41 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 666,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C41",
+    "x": 17950,
+    "y": 7850,
+    "rot": 0,
+    "props": {
+     "Value": "100pF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R44 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 684,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R44",
+    "x": 1850,
+    "y": 9800,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C42 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 694,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C42",
+    "x": 5750,
+    "y": 9850,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C43 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 699,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C43",
+    "x": 7550,
+    "y": 9850,
+    "rot": 0,
+    "props": {
+     "Value": "1nF C0G",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "C1 (tune with ADIsimPLL)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C44 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 709,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C44",
+    "x": 11350,
+    "y": 9850,
+    "rot": 0,
+    "props": {
+     "Value": "22nF C0G",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "C2"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C45 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 719,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C45",
+    "x": 15150,
+    "y": 9850,
+    "rot": 0,
+    "props": {
+     "Value": "470pF C0G",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "C3 post filter"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C46 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 724,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C46",
+    "x": 16900,
+    "y": 9850,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U11 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 729,
+    "lib": "Logic_LevelTranslator",
+    "part": "SN74LVC8T245",
+    "unit": 0,
+    "ref": "U11",
+    "x": 18950,
+    "y": 11200,
+    "rot": 0,
+    "props": {
+     "Value": "SN74LVC8T245PW",
+     "PCB Footprint": "TSSOP-24_4.4x7.8mm_P0.65mm",
+     "MPN": "TI SN74LVC8T245PWR"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C47 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 774,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C47",
+    "x": 1900,
+    "y": 13450,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C48 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 779,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C48",
+    "x": 3650,
+    "y": 13450,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "TP1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 784,
+    "lib": "Connector",
+    "part": "TestPoint",
+    "unit": 0,
+    "ref": "TP1",
+    "x": 4650,
+    "y": 13500,
+    "rot": 0,
+    "props": {
+     "Value": "VTUNE",
+     "PCB Footprint": "TestPoint_Pad_D1.0mm"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "TP2 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 787,
+    "lib": "Connector",
+    "part": "TestPoint",
+    "unit": 0,
+    "ref": "TP2",
+    "x": 5050,
+    "y": 13500,
+    "rot": 0,
+    "props": {
+     "Value": "MUXOUT",
+     "PCB Footprint": "TestPoint_Pad_D1.0mm"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "TP3 is off the 100 mil grid",
+   "page": "SCHEMATIC1/RF_PLL",
+   "at": {
+    "id": 790,
+    "lib": "Connector",
+    "part": "TestPoint",
+    "unit": 0,
+    "ref": "TP3",
+    "x": 5450,
+    "y": 13500,
+    "rot": 0,
+    "props": {
+     "Value": "3V3_RF",
+     "PCB Footprint": "TestPoint_Pad_D1.0mm"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C50 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 839,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C50",
+    "x": 7650,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "AC coupling, HPF 160 Hz; on the TRA side next to its IF pins"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C51 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 844,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C51",
+    "x": 9800,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R50 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 849,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R50",
+    "x": 11750,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "Rg (TRA IF load > 500 Ω)"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R51 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 854,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R51",
+    "x": 13750,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R52 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 859,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R52",
+    "x": 15850,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "2k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "Rf"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C52 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 864,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C52",
+    "x": 17950,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "330pF C0G",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "Cf: pole 241 kHz"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C53 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 874,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C53",
+    "x": 1900,
+    "y": 3650,
+    "rot": 0,
+    "props": {
+     "Value": "330pF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C54 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 889,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C54",
+    "x": 8550,
+    "y": 3650,
+    "rot": 0,
+    "props": {
+     "Value": "2.2nF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C55 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 894,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C55",
+    "x": 10950,
+    "y": 3650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C56 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 899,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C56",
+    "x": 13050,
+    "y": 3650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R56 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 904,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R56",
+    "x": 15050,
+    "y": 3600,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R57 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 909,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R57",
+    "x": 17050,
+    "y": 3600,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R58 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 914,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R58",
+    "x": 19150,
+    "y": 3600,
+    "rot": 0,
+    "props": {
+     "Value": "2k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C57 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 919,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C57",
+    "x": 21200,
+    "y": 3650,
+    "rot": 0,
+    "props": {
+     "Value": "330pF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R59 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 924,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R59",
+    "x": 1900,
+    "y": 4450,
+    "rot": 0,
+    "props": {
+     "Value": "2k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C58 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 929,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C58",
+    "x": 3950,
+    "y": 4500,
+    "rot": 0,
+    "props": {
+     "Value": "330pF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R60 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 934,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R60",
+    "x": 6000,
+    "y": 4450,
+    "rot": 0,
+    "props": {
+     "Value": "33",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R61 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 939,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R61",
+    "x": 8200,
+    "y": 4450,
+    "rot": 0,
+    "props": {
+     "Value": "33",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C59 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 944,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C59",
+    "x": 10650,
+    "y": 4500,
+    "rot": 0,
+    "props": {
+     "Value": "2.2nF C0G",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C61 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 954,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C61",
+    "x": 14750,
+    "y": 4500,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C62 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 959,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C62",
+    "x": 16550,
+    "y": 4500,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R62 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 964,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R62",
+    "x": 18400,
+    "y": 4450,
+    "rot": 0,
+    "props": {
+     "Value": "16.5k 0.1%",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "VCM = 1.245 V"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R63 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 969,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R63",
+    "x": 20000,
+    "y": 4450,
+    "rot": 0,
+    "props": {
+     "Value": "10k 0.1%",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C64 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 979,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C64",
+    "x": 1650,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U13 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 984,
+    "lib": "Analog_ADC",
+    "part": "AD7380-4",
+    "unit": 0,
+    "ref": "U13",
+    "x": 4050,
+    "y": 6500,
+    "rot": 0,
+    "props": {
+     "Value": "AD7380-4",
+     "PCB Footprint": "LFCSP-24-1EP_4x4mm_P0.5mm_EP0.5x0.5mm",
+     "MPN": "ADI AD7380-4BCPZ"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C65 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1023,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C65",
+    "x": 6900,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C66 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1028,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C66",
+    "x": 8750,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric",
+     "Note": "internal 2.5 V reference"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C67 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1033,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C67",
+    "x": 10600,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C68 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1038,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C68",
+    "x": 12450,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C69 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1043,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C69",
+    "x": 14250,
+    "y": 5350,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "TP4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/IF_ADC",
+   "at": {
+    "id": 1048,
+    "lib": "Connector",
+    "part": "TestPoint",
+    "unit": 0,
+    "ref": "TP4",
+    "x": 15250,
+    "y": 5400,
+    "rot": 0,
+    "props": {
+     "Value": "IF_I",
+     "PCB Footprint": "TestPoint_Pad_D1.0mm"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "U14 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1051,
+    "lib": "RF_Module",
+    "part": "ESP32-S3-WROOM-1",
+    "unit": 0,
+    "ref": "U14",
+    "x": 2450,
+    "y": 3000,
+    "rot": 0,
+    "props": {
+     "Value": "ESP32-S3-WROOM-1-N16R8",
+     "PCB Footprint": "ESP32-S3-WROOM-1",
+     "MPN": "Espressif ESP32-S3-WROOM-1-N16R8"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C70 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1125,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C70",
+    "x": 5150,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "10µF",
+     "PCB Footprint": "C_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C71 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1130,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C71",
+    "x": 6950,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R70 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1135,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R70",
+    "x": 8750,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C72 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1140,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C72",
+    "x": 10750,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "1µF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "SW4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1145,
+    "lib": "Switch",
+    "part": "SW_Push",
+    "unit": 0,
+    "ref": "SW4",
+    "x": 12550,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "RESET",
+     "PCB Footprint": "SW_SPST_TL3342",
+     "MPN": "E-Switch TL3342F160QG"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "J5 is off the 100 mil grid",
+   "page": "SCHEMATIC1/MCU",
+   "at": {
+    "id": 1150,
+    "lib": "OpenSch",
+    "part": "CONN_1x4",
+    "unit": 0,
+    "ref": "J5",
+    "x": 14350,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "UART/DEBUG",
+     "PCB Footprint": "PinHeader_1x04_P2.54mm_Vertical"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "SW2 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1159,
+    "lib": "Switch",
+    "part": "SW_Push",
+    "unit": 0,
+    "ref": "SW2",
+    "x": 1950,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "SCAN",
+     "PCB Footprint": "SW_SPST_TL3342",
+     "MPN": "E-Switch TL3342F160QG"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R72 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1164,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R72",
+    "x": 3850,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C73 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1169,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C73",
+    "x": 6000,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "SW3 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1174,
+    "lib": "Switch",
+    "part": "SW_Push",
+    "unit": 0,
+    "ref": "SW3",
+    "x": 7900,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "MODE/BOOT",
+     "PCB Footprint": "SW_SPST_TL3342",
+     "MPN": "E-Switch TL3342F160QG"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "J3 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1184,
+    "lib": "OpenSch",
+    "part": "CONN_1x4",
+    "unit": 0,
+    "ref": "J3",
+    "x": 11850,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "OLED SSD1306 128x64",
+     "PCB Footprint": "PinHeader_1x04_P2.54mm_Vertical",
+     "MPN": "0.96\" I2C OLED module"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R73 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1202,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R73",
+    "x": 14550,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "4.7k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R74 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1207,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R74",
+    "x": 16650,
+    "y": 1600,
+    "rot": 0,
+    "props": {
+     "Value": "4.7k",
+     "PCB Footprint": "R_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C75 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1236,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C75",
+    "x": 21650,
+    "y": 1650,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "C76 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1241,
+    "lib": "OpenSch",
+    "part": "C",
+    "unit": 0,
+    "ref": "C76",
+    "x": 1900,
+    "y": 4250,
+    "rot": 0,
+    "props": {
+     "Value": "100nF",
+     "PCB Footprint": "C_0402_1005Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "BZ1 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1246,
+    "lib": "Device",
+    "part": "Buzzer",
+    "unit": 0,
+    "ref": "BZ1",
+    "x": 3650,
+    "y": 4300,
+    "rot": 0,
+    "props": {
+     "Value": "CMT-8504",
+     "PCB Footprint": "MagneticBuzzer_CUI_CMT-8504-100-SMT",
+     "MPN": "CUI CMT-8504-100-SMT"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "Q2 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1256,
+    "lib": "Transistor_BJT",
+    "part": "MMBT3904",
+    "unit": 0,
+    "ref": "Q2",
+    "x": 6750,
+    "y": 4700,
+    "rot": 0,
+    "props": {
+     "Value": "MMBT3904",
+     "PCB Footprint": "SOT-23"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R76 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1268,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R76",
+    "x": 9850,
+    "y": 4200,
+    "rot": 0,
+    "props": {
+     "Value": "10k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "keeps GPIO45 strap low at boot"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "R77 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1278,
+    "lib": "OpenSch",
+    "part": "R",
+    "unit": 0,
+    "ref": "R77",
+    "x": 13650,
+    "y": 4200,
+    "rot": 0,
+    "props": {
+     "Value": "1k",
+     "PCB Footprint": "R_0402_1005Metric",
+     "Note": "pulls GPIO46 strap low"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  },
+  {
+   "kind": "off-grid",
+   "severity": "warning",
+   "message": "D4 is off the 100 mil grid",
+   "page": "SCHEMATIC1/USER_IO",
+   "at": {
+    "id": 1283,
+    "lib": "Device",
+    "part": "LED",
+    "unit": 0,
+    "ref": "D4",
+    "x": 15650,
+    "y": 4200,
+    "rot": 0,
+    "props": {
+     "Value": "BLUE",
+     "PCB Footprint": "LED_0603_1608Metric"
+    },
+    "shownProps": [
+     "Reference",
+     "Value"
+    ]
+   }
+  }
+ ]
+}
